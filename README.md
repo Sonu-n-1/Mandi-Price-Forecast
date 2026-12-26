@@ -1,7 +1,7 @@
 # Mandi Price Forecast
 
 ## Description
-Forecasts the weekly wholesale (modal) price of one crop in one market up to 4 weeks ahead, initially Tomato at Kolar APMC, Karnataka. It compares a statistical model and a machine learning model against a simple baseline, serves the best one through a REST API and shows it in web and mobile clients.
+Forecasts the weekly wholesale (modal) price of one crop in one market up to 4 weeks ahead, initially Tomato at Kolar APMC, Karnataka. It compares a statistical model and a machine learning model against a simple baseline, serves the best one through a REST API and shows it on a web page. A React Native screen is included but not yet tested.
 
 ## Features
 - Reads yearly Agmarknet CSV exports from a folder
