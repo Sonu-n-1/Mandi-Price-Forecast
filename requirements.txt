@@ -1,0 +1,8 @@
+numpy
+pandas
+lightgbm
+statsmodels
+django
+djangorestframework
+django-cors-headers
+scikit-learn

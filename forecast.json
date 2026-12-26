@@ -1,0 +1,30 @@
+{
+  "source": "Agmarknet export (data)",
+  "unit": "Rs/quintal",
+  "wape_percent": {
+    "naive": 40.18,
+    "sarima": 39.56,
+    "lightgbm": 37.35
+  },
+  "best_model": "lightgbm",
+  "last_price": 1165,
+  "last_date": "2023-12-31",
+  "forecast": [
+    {
+      "week": "2024-01-07",
+      "price": 1044
+    },
+    {
+      "week": "2024-01-14",
+      "price": 912
+    },
+    {
+      "week": "2024-01-21",
+      "price": 804
+    },
+    {
+      "week": "2024-01-28",
+      "price": 723
+    }
+  ]
+}
